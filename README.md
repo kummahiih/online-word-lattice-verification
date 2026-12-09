@@ -9,6 +9,19 @@ Minimal, dependency-free reproducibility repository for Pauli Rikula's preprint 
 - [Exact v2 verification artifact (earlier review)](https://github.com/kummahiih/online-word-lattice-verification/tree/12176421c3aeacb88e15caa2dc78312989166fd1)
 - [Original implementation revision](https://github.com/kummahiih/python-lattice-filtration-equations/tree/18c7b6448d0f23710b1cfba343fd1c55dce3b1e6)
 
+## V4 manuscript revision (prepared 9 December 2026)
+
+The next manuscript revision keeps the V3 online algorithm and finite verifier unchanged. The predecessor archive is [Zenodo v3, DOI 10.5281/zenodo.24988676](https://doi.org/10.5281/zenodo.24988676). The author identifies the current published certXiv record as `certxiv:2612.00054v1`; the supplied dashboard reports 79/100 and TCB-2. No new V4 Zenodo DOI or new certXiv publication/replay is claimed.
+
+| V4 replay component | Git blob SHA-1 |
+| --- | --- |
+| `verify_word_lattice.py` | `a77a1a3ddcfb78da422485a37bcfafda4fc66ece` |
+| `online_word_lattice.py` | `08b0f89294c8513840a4494c418e1818c53f8c07` |
+
+The [V4 bibliography](references-v4.bib) includes immutable line anchors to author-source passages. The [archived CI excerpts](ci-replay-v3.txt) identify the exact checked-out main-repository commit, Python versions, command and PASS output. Both code blobs match those tested in CI. These excerpts are GitHub Actions evidence, not a fresh local run or independent certXiv replay of the V4 submission.
+
+**Citation-index correction:** `cxli` refers to an author-maintained GitHub chapter at a fixed commit, not a DOI-bearing article. Do not assign a DOI to that entry in the citation dossier. The STACS paper and its DOI belong to `simon` only. The other pinned author-source entries are likewise repository references.
+
 ## V3 replay
 
 The current verifier accompanies the published Zenodo preprint v3 (DOI `10.5281/zenodo.24988676`) and addresses the external AI referee's artifact comments. The online algorithm is unchanged. The v3 verifier, implementation and bibliography have matching Git blob hashes in this repository and the pinned main research repository.
