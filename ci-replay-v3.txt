@@ -1,0 +1,38 @@
+Word lattice verifier — archived GitHub Actions log excerpts
+Collected 2026-12-09; not a new local run or certXiv replay.
+Main repository: https://github.com/kummahiih/python-lattice-filtration-equations
+Run: https://github.com/kummahiih/python-lattice-filtration-equations/actions/runs/48174085564
+Checked-out merge commit: 52cd3710f6d9909d5dae4a264ffb1b230db21df8
+Git blob hashes verified by fetching files at that commit and dedicated artifact da1286352aacd66cb896fe2a86dc48ab40957958:
+verify_word_lattice.py: a77a1a3ddcfb78da422485a37bcfafda4fc66ece
+online_word_lattice.py: 08b0f89294c8513840a4494c418e1818c53f8c07
+Main repository implementation path: src/lattice_filtration_equations/online_word_lattice.py
+Only ANSI color escapes removed; irrelevant environment and unrelated job output omitted.
+
+Job: https://github.com/kummahiih/python-lattice-filtration-equations/actions/runs/48174085564/job/147859357476
+2026-12-08T22:14:02.8520525Z [command]/usr/bin/git log -1 --format=%H
+2026-12-08T22:14:02.8537473Z 52cd3710f6d9909d5dae4a264ffb1b230db21df8
+2026-12-08T22:14:08.1763442Z Successfully set up CPython (3.10.22)
+2026-12-08T22:14:08.1882294Z ##[group]Run python -B verify_word_lattice.py
+2026-12-08T22:14:08.1882724Z python -B verify_word_lattice.py
+2026-12-08T22:14:08.1907704Z shell: /usr/bin/bash -e {0}
+2026-12-08T22:14:08.3980479Z PASS: 1093 words, 6015 nonempty prefix checks; 21 distinct ordered Grams
+2026-12-08T22:14:08.3981386Z PASS: 152 named level-two classes; signature and paired Grams agree with explicit states
+2026-12-08T22:14:08.3982170Z PASS: 1093 fixed-frame checks of literal degrees, reconstruction, both Grams and reversal
+2026-12-08T22:14:08.3982999Z PASS: norm-two roots, named collision matrices, support and level-three controls, 22 capacity-control prefixes
+2026-12-08T22:14:08.3983919Z Scope: finite exact regression evidence only; not a formal proof or performance benchmark.
+2026-12-08T22:14:08.4061260Z ##[group]Run python -m pip install --require-hashes --only-binary=:all: -r requirements-ci.txt
+
+Job: https://github.com/kummahiih/python-lattice-filtration-equations/actions/runs/48174085564/job/147859357624
+2026-12-08T22:13:57.6797041Z [command]/usr/bin/git log -1 --format=%H
+2026-12-08T22:13:57.6839884Z 52cd3710f6d9909d5dae4a264ffb1b230db21df8
+2026-12-08T22:13:57.9864414Z Successfully set up CPython (3.12.16)
+2026-12-08T22:13:58.0099071Z ##[group]Run python -B verify_word_lattice.py
+2026-12-08T22:13:58.0100635Z python -B verify_word_lattice.py
+2026-12-08T22:13:58.0199370Z shell: /usr/bin/bash -e {0}
+2026-12-08T22:13:58.4180675Z PASS: 1093 words, 6015 nonempty prefix checks; 21 distinct ordered Grams
+2026-12-08T22:13:58.4183821Z PASS: 152 named level-two classes; signature and paired Grams agree with explicit states
+2026-12-08T22:13:58.4186872Z PASS: 1093 fixed-frame checks of literal degrees, reconstruction, both Grams and reversal
+2026-12-08T22:13:58.4190168Z PASS: norm-two roots, named collision matrices, support and level-three controls, 22 capacity-control prefixes
+2026-12-08T22:13:58.4193858Z Scope: finite exact regression evidence only; not a formal proof or performance benchmark.
+2026-12-08T22:13:58.4338104Z ##[group]Run python -m pip install --require-hashes --only-binary=:all: -r requirements-ci.txt
